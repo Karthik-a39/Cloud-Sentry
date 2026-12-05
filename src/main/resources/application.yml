@@ -1,0 +1,8 @@
+spring:
+  application:
+     name: CloudSentry
+
+
+
+server:
+  port: 8080
