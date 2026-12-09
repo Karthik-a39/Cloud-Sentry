@@ -25,9 +25,6 @@ public class RegisterRequest {
     @Size(min = 8, message = "Password must contain at least 8 characters")
     private String password;
 
-    @NotBlank(message = "Confirm password is required")
-    private String confirmPassword;
-
     @NotBlank(message = "Organization name is required")
     private String organizationName;
 }
