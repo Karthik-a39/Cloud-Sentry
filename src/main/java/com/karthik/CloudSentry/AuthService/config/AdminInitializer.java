@@ -1,8 +1,8 @@
-package com.karthik.CloudSentry.auth.config;
+package com.karthik.CloudSentry.AuthService.config;
 
-import com.karthik.CloudSentry.auth.entities.UserEntity;
-import com.karthik.CloudSentry.auth.dtos.Role;
-import com.karthik.CloudSentry.auth.repos.UserRepo;
+import com.karthik.CloudSentry.AuthService.entities.UserEntity;
+import com.karthik.CloudSentry.AuthService.dtos.Role;
+import com.karthik.CloudSentry.AuthService.repos.UserRepo;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;

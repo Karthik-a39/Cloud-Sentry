@@ -1,6 +1,6 @@
-package com.karthik.CloudSentry.auth.repos;
+package com.karthik.CloudSentry.AuthService.repos;
 
-import com.karthik.CloudSentry.auth.entities.UserEntity;
+import com.karthik.CloudSentry.AuthService.entities.UserEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

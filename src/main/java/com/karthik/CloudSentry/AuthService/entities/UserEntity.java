@@ -1,6 +1,6 @@
-package com.karthik.CloudSentry.auth.entities;
+package com.karthik.CloudSentry.AuthService.entities;
 
-import com.karthik.CloudSentry.auth.dtos.Role;
+import com.karthik.CloudSentry.AuthService.dtos.Role;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;

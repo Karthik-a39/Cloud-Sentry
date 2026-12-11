@@ -1,4 +1,4 @@
-package com.karthik.CloudSentry.auth.dtos;
+package com.karthik.CloudSentry.AuthService.dtos;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

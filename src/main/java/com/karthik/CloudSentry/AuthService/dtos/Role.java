@@ -1,4 +1,4 @@
-package com.karthik.CloudSentry.auth.dtos;
+package com.karthik.CloudSentry.AuthService.dtos;
 
 public enum Role {
     ADMIN,

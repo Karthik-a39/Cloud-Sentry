@@ -1,7 +1,7 @@
-package com.karthik.CloudSentry.auth.services;
+package com.karthik.CloudSentry.AuthService.services;
 
-import com.karthik.CloudSentry.auth.entities.UserEntity;
-import com.karthik.CloudSentry.auth.repos.UserRepo;
+import com.karthik.CloudSentry.AuthService.entities.UserEntity;
+import com.karthik.CloudSentry.AuthService.repos.UserRepo;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.User;
